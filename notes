@@ -1,0 +1,13 @@
+
+
+    ____________What needs_____________
+need open ai key 
+need to install a npm i langchain 
+
+  _________________ why use _________________
+chatOpenAI  : if need question -answer thing so us this  
+import {chatOpenAI} from '@langchain/openai
+
+
+to read .env file need to install
+npm i dotenv 
